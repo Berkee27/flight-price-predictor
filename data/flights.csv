@@ -1,0 +1,801 @@
+airline,source_city,destination_city,distance_km,days_before_flight,stops,departure_hour,duration_minutes,price_try
+AJet,Ankara,London,2453,49,0,8,193,4219.2
+Pegasus,Antalya,Paris,2267,62,1,15,247,2859.67
+SunExpress,Adana,Rome,1302,82,1,9,172,700.0
+AJet,Ankara,Paris,2112,88,0,7,156,2613.41
+Turkish Airlines,Istanbul,Amsterdam,2087,45,0,12,139,4128.41
+SunExpress,Adana,Rome,1324,38,1,14,180,2008.36
+AJet,Istanbul,Amsterdam,2060,18,0,0,159,4049.84
+AJet,Izmir,Rome,1419,49,1,21,192,2793.54
+Turkish Airlines,Ankara,Amsterdam,2288,83,0,21,192,3807.39
+Pegasus,Istanbul,London,2310,44,2,14,279,2372.44
+Pegasus,Antalya,Paris,2253,32,0,13,145,3900.19
+SunExpress,Istanbul,London,2474,10,1,16,240,4131.85
+AJet,Antalya,Dubai,3041,36,0,10,213,5070.82
+SunExpress,Antalya,Paris,2248,22,2,8,318,3477.29
+Pegasus,Istanbul,Amsterdam,2026,88,2,8,293,2895.24
+Turkish Airlines,Istanbul,Amsterdam,2049,48,1,3,245,2700.97
+Pegasus,Antalya,Paris,2254,13,0,20,181,4308.17
+Turkish Airlines,Izmir,Berlin,1923,7,0,7,152,4826.27
+SunExpress,Istanbul,Berlin,1534,77,1,6,207,1569.04
+AJet,Adana,Amsterdam,2241,84,1,23,247,2729.18
+AJet,Ankara,Berlin,1943,69,0,12,151,3082.05
+Pegasus,Istanbul,Rome,1382,12,0,14,136,3092.4
+SunExpress,Adana,London,2566,9,0,5,200,4567.23
+SunExpress,Istanbul,Rome,1316,18,1,6,160,2626.22
+AJet,Izmir,Amsterdam,2186,68,1,17,216,2916.59
+Turkish Airlines,Adana,Paris,2055,69,1,10,237,3375.4
+Pegasus,Izmir,London,2219,76,1,3,260,2330.55
+Turkish Airlines,Izmir,Amsterdam,2313,9,0,20,177,5380.23
+Turkish Airlines,Ankara,Rome,1282,14,0,9,125,4221.78
+AJet,Istanbul,Berlin,1745,82,0,16,95,1913.15
+AJet,Izmir,London,2334,84,1,8,243,2435.23
+SunExpress,Adana,Paris,2081,66,0,13,159,2343.84
+Turkish Airlines,Istanbul,London,2479,10,0,18,176,5965.31
+Pegasus,Adana,Berlin,1712,7,0,21,179,3894.13
+Pegasus,Izmir,Amsterdam,2245,6,0,4,171,4350.36
+Turkish Airlines,Izmir,Paris,2304,63,1,16,234,2924.2
+Turkish Airlines,Istanbul,Paris,2289,77,0,21,177,4889.23
+Pegasus,Antalya,Rome,1429,57,0,15,70,2046.71
+Turkish Airlines,Istanbul,Dubai,3189,24,1,3,295,5521.53
+AJet,Ankara,London,2372,69,0,4,202,3634.75
+Pegasus,Antalya,Amsterdam,2193,6,0,4,156,3768.46
+SunExpress,Istanbul,London,2636,75,0,2,186,3526.47
+AJet,Izmir,London,2652,81,1,18,295,3378.67
+Turkish Airlines,Izmir,Berlin,1629,65,0,23,152,4209.24
+SunExpress,Istanbul,Paris,2213,80,1,12,246,2796.7
+AJet,Ankara,Dubai,3163,53,2,14,364,4312.29
+Pegasus,Ankara,Rome,1461,43,1,18,173,2904.52
+Turkish Airlines,Antalya,Paris,2273,30,0,9,159,5078.45
+AJet,Adana,Rome,1374,83,1,11,151,907.82
+Turkish Airlines,Adana,Berlin,1754,63,0,14,114,3662.4
+Turkish Airlines,Istanbul,Dubai,3035,18,0,7,221,5570.51
+Turkish Airlines,Istanbul,Dubai,2970,87,0,1,208,5136.85
+AJet,Istanbul,London,2495,6,0,13,161,4790.75
+AJet,Izmir,Amsterdam,2209,53,0,19,174,2647.16
+AJet,Istanbul,Rome,1319,18,0,1,106,2888.55
+AJet,Ankara,Amsterdam,2264,60,0,5,208,3581.58
+Pegasus,Adana,Dubai,3350,38,0,6,244,4838.69
+Pegasus,Adana,Dubai,2787,40,1,19,285,4379.75
+Turkish Airlines,Adana,Amsterdam,2239,61,2,12,308,2640.74
+Turkish Airlines,Ankara,London,2409,69,0,12,180,3466.86
+AJet,Antalya,Amsterdam,2269,35,1,15,254,3357.67
+Pegasus,Antalya,Berlin,1806,90,0,6,154,2180.13
+Pegasus,Istanbul,Amsterdam,2291,45,0,17,183,3864.4
+AJet,Izmir,Paris,2391,15,0,0,179,4759.67
+AJet,Izmir,Amsterdam,2223,1,0,2,164,3970.67
+Pegasus,Ankara,Berlin,1936,19,0,19,122,4023.27
+Pegasus,Antalya,Berlin,1519,63,0,15,101,2321.94
+Turkish Airlines,Antalya,Rome,1591,49,0,4,110,2764.06
+Turkish Airlines,Izmir,London,2545,31,0,10,173,4645.64
+Pegasus,Antalya,Berlin,1929,44,0,1,157,3154.01
+Turkish Airlines,Antalya,Dubai,2854,76,0,16,243,5271.98
+Pegasus,Izmir,London,2400,52,0,18,166,4095.71
+SunExpress,Ankara,Amsterdam,2218,6,0,6,176,3644.25
+Turkish Airlines,Antalya,Berlin,1798,5,0,8,118,3543.3
+Turkish Airlines,Antalya,London,2534,44,0,5,189,4948.72
+Turkish Airlines,Adana,Amsterdam,2330,37,0,9,165,4738.01
+Turkish Airlines,Istanbul,Paris,2038,77,0,6,169,3968.01
+AJet,Izmir,Berlin,1917,53,2,5,264,1739.96
+Pegasus,Adana,London,2501,69,0,10,213,3804.33
+AJet,Izmir,London,2476,53,0,20,186,4379.47
+AJet,Adana,Paris,2073,32,0,18,146,3716.26
+Pegasus,Istanbul,Dubai,3060,60,2,7,340,3624.57
+AJet,Istanbul,Berlin,1510,56,1,22,186,2139.61
+Turkish Airlines,Antalya,Berlin,1878,65,1,5,227,3224.57
+Turkish Airlines,Ankara,Amsterdam,2021,18,2,21,291,3866.52
+Turkish Airlines,Izmir,Amsterdam,2206,58,0,7,214,4653.1
+AJet,Izmir,Berlin,1786,26,2,12,296,2229.73
+Pegasus,Izmir,London,2640,72,0,4,197,2922.64
+Turkish Airlines,Adana,Paris,2229,72,1,18,230,4361.04
+Pegasus,Istanbul,Amsterdam,2117,57,0,7,172,3328.4
+Turkish Airlines,Antalya,Amsterdam,2139,86,0,20,148,3528.37
+AJet,Adana,Berlin,1953,49,2,1,304,2162.93
+Pegasus,Antalya,Dubai,3064,3,0,12,243,5332.87
+Pegasus,Ankara,Paris,2204,55,2,3,305,2180.33
+Turkish Airlines,Istanbul,Amsterdam,2172,70,0,21,181,4148.03
+AJet,Antalya,Berlin,1612,10,1,10,223,3349.1
+Pegasus,Izmir,Rome,1447,10,2,16,245,2248.68
+Turkish Airlines,Istanbul,Dubai,2789,25,0,21,212,4793.26
+Turkish Airlines,Ankara,London,2590,76,2,12,359,3941.85
+SunExpress,Adana,Dubai,3015,48,1,1,316,4025.83
+SunExpress,Ankara,Rome,1686,88,1,5,188,1975.75
+AJet,Istanbul,London,2368,79,0,5,182,2686.76
+Turkish Airlines,Antalya,Rome,1388,50,0,21,111,3276.6
+SunExpress,Istanbul,London,2716,62,1,21,281,3710.07
+AJet,Adana,London,2643,30,0,11,176,4881.64
+AJet,Adana,London,2416,9,0,21,155,4503.67
+Pegasus,Adana,Amsterdam,2227,36,0,5,154,3868.98
+Turkish Airlines,Adana,Paris,2250,54,1,16,219,3310.33
+Turkish Airlines,Ankara,Amsterdam,2234,17,0,9,159,4875.45
+SunExpress,Ankara,London,2416,20,1,5,264,3781.78
+Pegasus,Ankara,Berlin,1789,2,2,6,264,3283.79
+Turkish Airlines,Izmir,Dubai,2808,67,0,10,220,4098.06
+Turkish Airlines,Adana,Dubai,3016,81,0,8,208,4315.73
+Pegasus,Antalya,Rome,1454,75,1,5,168,768.58
+Turkish Airlines,Antalya,London,2473,35,0,8,202,4656.25
+SunExpress,Adana,Rome,1206,54,1,3,170,1390.86
+AJet,Antalya,Rome,1519,87,1,23,167,866.96
+AJet,Ankara,Paris,2294,54,1,9,245,3071.84
+Pegasus,Izmir,London,2413,27,0,2,230,3174.36
+AJet,Izmir,Dubai,2966,31,1,13,293,3842.3
+Pegasus,Istanbul,Amsterdam,2020,66,1,21,207,3317.17
+AJet,Antalya,London,2377,41,0,8,179,4374.69
+Turkish Airlines,Antalya,Berlin,1735,76,1,20,200,3055.74
+Pegasus,Antalya,Amsterdam,2347,78,1,14,243,2208.64
+Turkish Airlines,Izmir,London,2423,4,1,17,251,4442.32
+Pegasus,Antalya,Berlin,1877,66,0,7,116,2582.59
+Turkish Airlines,Adana,Amsterdam,2135,34,0,0,145,4219.47
+Turkish Airlines,Izmir,Dubai,3030,47,0,8,230,5838.77
+Turkish Airlines,Izmir,London,2483,24,0,22,188,5232.7
+Pegasus,Istanbul,Paris,2355,34,0,18,170,4533.99
+Turkish Airlines,Antalya,Dubai,2936,30,2,18,352,4564.98
+SunExpress,Adana,Rome,1211,5,0,21,94,3413.57
+Pegasus,Antalya,Dubai,2834,71,1,8,301,3565.96
+Pegasus,Adana,Berlin,1736,13,0,7,132,3635.52
+Pegasus,Adana,Rome,1250,34,0,22,104,3195.35
+Turkish Airlines,Antalya,Dubai,3049,18,0,13,224,5062.45
+SunExpress,Izmir,Berlin,1744,15,0,7,146,3816.13
+Pegasus,Istanbul,Amsterdam,2485,34,1,6,264,4128.95
+AJet,Istanbul,Paris,2041,83,2,21,304,1620.89
+Turkish Airlines,Ankara,Amsterdam,2224,85,1,1,250,2762.5
+Pegasus,Izmir,Berlin,1665,35,0,1,140,2689.63
+Pegasus,Antalya,Dubai,2941,46,1,17,289,4188.93
+SunExpress,Izmir,Dubai,3017,89,0,0,237,3180.87
+Pegasus,Istanbul,Amsterdam,1921,22,2,4,299,2943.36
+Pegasus,Ankara,Rome,1428,86,0,23,97,1973.51
+Turkish Airlines,Adana,Amsterdam,2428,10,0,10,174,5588.35
+Turkish Airlines,Adana,Rome,1346,21,0,17,107,3486.35
+Pegasus,Ankara,Paris,2281,31,0,11,184,3797.85
+Pegasus,Adana,Amsterdam,2323,4,0,2,162,3901.97
+Turkish Airlines,Antalya,London,2480,74,2,4,319,3014.96
+SunExpress,Adana,Paris,2180,77,1,18,231,3730.39
+SunExpress,Adana,Berlin,1527,35,2,2,203,2047.03
+Turkish Airlines,Antalya,Berlin,1877,76,0,14,140,2783.24
+Pegasus,Ankara,Berlin,1786,70,1,8,199,2414.63
+Turkish Airlines,Antalya,Dubai,2878,73,0,8,218,4372.78
+AJet,Ankara,London,2515,73,0,22,222,2920.15
+Turkish Airlines,Ankara,Rome,1330,52,0,14,78,2530.05
+AJet,Antalya,Dubai,2937,10,0,14,209,4943.53
+AJet,Izmir,London,2573,84,1,8,211,3529.04
+AJet,Izmir,Paris,2089,55,0,9,151,3752.61
+Turkish Airlines,Ankara,Paris,2376,82,0,16,175,3923.2
+SunExpress,Izmir,Amsterdam,2032,87,1,0,211,1734.43
+Turkish Airlines,Istanbul,Rome,1320,17,0,5,124,3477.47
+Turkish Airlines,Antalya,Amsterdam,2431,37,2,14,334,3861.55
+Pegasus,Izmir,Amsterdam,2335,18,0,14,181,3793.42
+Pegasus,Adana,Amsterdam,2212,5,1,2,228,3543.65
+SunExpress,Izmir,Rome,1287,87,1,18,185,1769.29
+AJet,Izmir,Paris,2186,84,1,13,233,2180.99
+Turkish Airlines,Istanbul,Amsterdam,2209,84,1,5,219,3239.67
+SunExpress,Istanbul,Dubai,3005,80,1,18,262,4653.34
+Turkish Airlines,Ankara,Rome,1389,59,1,23,163,2375.51
+Pegasus,Ankara,Dubai,2996,47,0,10,246,5190.74
+Turkish Airlines,Ankara,Rome,1374,90,0,6,151,2541.25
+SunExpress,Ankara,Amsterdam,2027,50,1,7,222,2616.85
+Turkish Airlines,Antalya,Rome,1338,58,0,14,88,2467.65
+Turkish Airlines,Istanbul,Berlin,1910,20,0,1,123,4044.06
+Pegasus,Ankara,Berlin,1636,68,0,11,137,1949.07
+SunExpress,Istanbul,Amsterdam,2177,74,0,0,132,3153.13
+SunExpress,Ankara,Dubai,2902,62,0,0,234,4427.36
+AJet,Antalya,Paris,2263,45,1,10,255,4050.81
+SunExpress,Istanbul,Amsterdam,2153,18,1,17,239,4190.52
+SunExpress,Ankara,Amsterdam,2377,4,1,21,243,4290.98
+Pegasus,Istanbul,Berlin,1861,57,0,2,154,2067.35
+Turkish Airlines,Adana,Paris,2093,62,0,5,164,3708.49
+AJet,Antalya,Amsterdam,2281,70,1,10,225,3131.56
+AJet,Ankara,Paris,2157,86,0,13,203,2791.42
+Pegasus,Istanbul,Amsterdam,2131,45,1,23,222,3846.25
+Turkish Airlines,Istanbul,Berlin,1838,75,0,16,157,3793.74
+AJet,Izmir,Dubai,2941,65,2,12,308,3470.27
+Turkish Airlines,Antalya,Amsterdam,2307,25,0,1,203,4328.92
+SunExpress,Izmir,London,2407,77,1,1,280,2617.55
+Turkish Airlines,Adana,Amsterdam,2126,5,1,3,229,4259.56
+Turkish Airlines,Ankara,Paris,2171,54,0,15,178,3651.59
+SunExpress,Ankara,London,2432,85,1,7,263,3280.19
+Turkish Airlines,Izmir,Berlin,1932,60,0,5,136,3677.76
+Turkish Airlines,Ankara,London,2575,85,1,16,274,3023.43
+Pegasus,Adana,Paris,2455,6,1,19,238,4769.48
+SunExpress,Istanbul,Rome,1672,48,0,10,116,3416.92
+Turkish Airlines,Izmir,Dubai,2876,71,0,21,244,4175.37
+Turkish Airlines,Izmir,Amsterdam,2208,58,1,17,254,3795.46
+AJet,Istanbul,Dubai,2859,80,0,17,206,4296.23
+SunExpress,Izmir,Berlin,1707,42,1,20,182,3316.87
+Pegasus,Izmir,Rome,1324,62,1,4,154,1404.01
+Turkish Airlines,Ankara,Paris,2123,38,1,18,243,4420.93
+Turkish Airlines,Istanbul,Rome,1274,79,0,22,78,2595.36
+Turkish Airlines,Istanbul,Rome,1383,11,1,23,179,2904.73
+Turkish Airlines,Istanbul,Paris,2104,23,2,13,307,3099.93
+AJet,Izmir,Berlin,1901,9,0,18,144,4563.27
+Turkish Airlines,Istanbul,Paris,2140,64,0,21,185,4701.39
+Pegasus,Adana,Rome,1737,21,0,20,128,3702.41
+AJet,Ankara,Dubai,2946,29,0,21,222,5678.78
+Pegasus,Antalya,Dubai,3009,76,1,19,277,4245.89
+Turkish Airlines,Antalya,Berlin,1645,33,0,9,147,4365.7
+AJet,Izmir,Paris,2455,14,1,17,239,3902.23
+AJet,Adana,London,2634,2,0,9,210,5829.07
+AJet,Istanbul,Rome,1436,21,0,19,109,3681.52
+Turkish Airlines,Ankara,Dubai,2838,83,0,19,197,4469.16
+Turkish Airlines,Ankara,London,2525,50,1,22,247,3758.94
+SunExpress,Istanbul,Paris,2115,90,1,14,255,2476.46
+Pegasus,Ankara,Dubai,3175,20,0,11,248,4410.33
+Turkish Airlines,Ankara,Dubai,3097,32,1,3,283,5345.12
+Pegasus,Antalya,Amsterdam,2211,15,0,15,176,3642.32
+AJet,Ankara,London,2208,36,0,13,167,3830.24
+SunExpress,Adana,Dubai,2882,51,0,12,291,4105.85
+Turkish Airlines,Antalya,Dubai,3083,73,2,16,373,3813.98
+SunExpress,Adana,Paris,2396,34,1,20,242,3610.24
+Turkish Airlines,Istanbul,Dubai,3133,70,1,3,334,4491.76
+Pegasus,Adana,London,2309,57,0,10,141,4396.0
+AJet,Antalya,Paris,2286,27,0,17,178,4905.52
+Turkish Airlines,Adana,London,2622,83,1,19,307,4005.29
+Turkish Airlines,Ankara,Dubai,2801,40,0,18,213,5341.13
+Pegasus,Adana,Rome,1399,14,2,19,203,2714.43
+SunExpress,Izmir,Dubai,3033,87,1,20,290,4227.24
+Pegasus,Istanbul,Paris,2214,83,0,23,199,2541.57
+SunExpress,Izmir,London,2278,5,1,14,248,3926.52
+AJet,Istanbul,London,2461,82,2,5,303,1671.47
+Pegasus,Adana,Amsterdam,2161,86,0,13,153,3032.49
+AJet,Ankara,Rome,1382,75,1,17,160,2673.51
+Turkish Airlines,Ankara,London,2432,23,2,2,324,3978.03
+Turkish Airlines,Izmir,Dubai,2947,57,0,18,253,4357.75
+SunExpress,Izmir,Berlin,1795,49,1,13,224,2805.31
+AJet,Istanbul,Amsterdam,2253,56,0,22,182,3146.61
+Turkish Airlines,Adana,Berlin,1763,56,1,5,174,2660.41
+Pegasus,Adana,Amsterdam,2151,58,1,21,204,3225.38
+Pegasus,Antalya,Amsterdam,2211,47,1,10,246,3449.57
+SunExpress,Antalya,London,2269,63,0,13,148,3237.01
+Pegasus,Izmir,Paris,2307,48,1,15,238,2759.91
+Pegasus,Izmir,Rome,1400,2,0,13,114,3214.33
+Pegasus,Izmir,Dubai,3005,4,0,21,208,5320.46
+Pegasus,Istanbul,Berlin,1915,87,0,4,127,1984.06
+AJet,Istanbul,Dubai,2766,82,1,17,276,3448.47
+SunExpress,Ankara,Dubai,2763,53,0,23,223,4305.59
+Pegasus,Izmir,Dubai,3033,16,0,5,255,4882.01
+Turkish Airlines,Istanbul,Amsterdam,2199,71,1,6,246,2805.35
+Turkish Airlines,Istanbul,Dubai,3020,13,0,11,234,6286.63
+AJet,Adana,Paris,2195,34,0,17,154,2916.23
+AJet,Ankara,London,2580,30,0,23,177,4076.45
+Turkish Airlines,Izmir,Berlin,1912,2,0,19,137,4655.92
+Turkish Airlines,Izmir,Rome,1458,73,1,19,185,2667.77
+Pegasus,Antalya,London,2469,46,0,10,197,4362.91
+Turkish Airlines,Antalya,Amsterdam,1947,29,0,15,108,4642.46
+SunExpress,Ankara,Rome,1492,46,2,5,229,1522.04
+Turkish Airlines,Adana,London,2647,1,1,11,293,5255.38
+Turkish Airlines,Ankara,Amsterdam,2277,40,1,4,242,3974.58
+SunExpress,Adana,Berlin,1694,47,1,0,167,1766.88
+Turkish Airlines,Izmir,Paris,2331,31,2,20,356,4765.97
+Turkish Airlines,Istanbul,Berlin,1903,75,0,19,146,3153.24
+Turkish Airlines,Antalya,Dubai,3187,23,1,12,318,5567.55
+Turkish Airlines,Istanbul,London,2395,13,1,0,257,4815.73
+Turkish Airlines,Antalya,Dubai,2973,48,0,2,221,5242.5
+Turkish Airlines,Istanbul,Rome,1490,80,0,2,100,2574.67
+Turkish Airlines,Ankara,Dubai,3007,34,0,17,274,6047.65
+Turkish Airlines,Antalya,Dubai,2866,5,1,4,306,4698.35
+Pegasus,Adana,Berlin,1850,88,1,6,224,1682.17
+AJet,Izmir,Dubai,3069,40,1,20,313,4340.7
+Pegasus,Istanbul,Paris,2261,16,0,21,154,4217.33
+Turkish Airlines,Ankara,Dubai,3026,56,0,18,258,5516.0
+Pegasus,Adana,Dubai,2969,29,0,7,212,5400.24
+SunExpress,Antalya,Paris,2427,85,0,13,192,3096.45
+SunExpress,Istanbul,Amsterdam,2092,27,2,4,258,3341.27
+Turkish Airlines,Ankara,London,2430,50,1,20,211,4277.4
+Turkish Airlines,Ankara,London,2501,49,2,2,329,3207.16
+Turkish Airlines,Istanbul,Amsterdam,2305,22,1,17,226,4632.07
+Turkish Airlines,Adana,Rome,1220,45,2,12,184,1875.21
+Pegasus,Antalya,Paris,2093,10,0,18,172,4037.59
+Pegasus,Istanbul,Amsterdam,1955,58,0,10,193,3521.14
+Turkish Airlines,Antalya,Berlin,1804,69,0,3,167,3386.86
+Pegasus,Izmir,Paris,2116,86,0,18,158,2260.74
+Pegasus,Istanbul,Paris,2204,30,0,15,170,3154.39
+Turkish Airlines,Izmir,Dubai,3079,26,0,11,255,5750.62
+SunExpress,Istanbul,Rome,1323,50,2,8,254,1677.64
+Turkish Airlines,Ankara,Paris,2278,63,0,8,168,4404.32
+SunExpress,Adana,Dubai,2964,90,2,11,359,3127.37
+Turkish Airlines,Antalya,Amsterdam,2281,3,1,6,246,4118.87
+SunExpress,Istanbul,Dubai,3057,22,1,6,311,4210.64
+SunExpress,Adana,Amsterdam,2117,24,1,6,225,4064.02
+SunExpress,Izmir,London,2480,23,0,0,188,4476.63
+AJet,Adana,Amsterdam,2325,42,1,22,271,3062.55
+AJet,Antalya,London,2547,79,0,5,220,3018.17
+AJet,Ankara,London,2332,3,2,3,319,3326.82
+AJet,Izmir,Dubai,3079,74,0,3,271,3590.52
+Turkish Airlines,Izmir,Rome,1270,56,0,23,90,3132.86
+Pegasus,Antalya,Berlin,1970,56,1,11,249,2223.8
+Pegasus,Ankara,Dubai,3123,62,1,7,316,4595.16
+SunExpress,Ankara,London,2535,11,0,9,260,4830.5
+Pegasus,Ankara,Berlin,1819,68,1,2,181,1652.41
+Pegasus,Ankara,Rome,1375,23,0,7,92,2954.23
+AJet,Istanbul,Berlin,1881,47,1,5,218,1705.58
+Turkish Airlines,Istanbul,Rome,1356,61,0,19,112,3248.69
+Turkish Airlines,Adana,Dubai,3028,55,0,1,272,4906.95
+Pegasus,Istanbul,London,2605,30,0,10,187,4996.15
+Pegasus,Adana,London,2433,36,0,18,205,3418.73
+Turkish Airlines,Istanbul,Dubai,2926,43,0,20,248,6048.25
+Pegasus,Antalya,Paris,2107,4,0,12,176,4419.99
+Pegasus,Ankara,Paris,2122,66,0,5,144,3435.32
+Turkish Airlines,Izmir,Amsterdam,1981,9,0,8,181,4843.16
+Pegasus,Ankara,Amsterdam,2288,42,0,5,201,3979.56
+AJet,Izmir,Rome,1617,59,0,15,136,1920.75
+Turkish Airlines,Izmir,Paris,2421,8,1,7,255,5267.47
+SunExpress,Izmir,London,2305,90,2,15,312,1702.78
+SunExpress,Ankara,Paris,2337,34,0,15,178,3318.69
+Pegasus,Izmir,Rome,1571,2,2,22,264,2028.09
+Turkish Airlines,Adana,London,2445,60,0,8,189,4508.46
+Pegasus,Izmir,Amsterdam,2212,51,0,23,153,2967.28
+SunExpress,Ankara,Rome,1159,58,1,9,133,2125.18
+AJet,Istanbul,Paris,2282,68,1,16,225,2155.2
+AJet,Ankara,London,2372,43,1,15,252,2460.16
+Pegasus,Istanbul,London,2524,75,0,19,194,4303.95
+AJet,Istanbul,Paris,2063,34,1,11,228,3578.27
+Turkish Airlines,Adana,Amsterdam,2265,50,0,19,184,4041.53
+AJet,Istanbul,Dubai,3123,15,0,8,228,5682.55
+Turkish Airlines,Izmir,Paris,2156,56,0,11,195,4294.8
+AJet,Adana,Dubai,2864,24,2,11,345,3945.68
+SunExpress,Adana,Berlin,1541,63,0,16,110,2481.54
+Turkish Airlines,Istanbul,Amsterdam,2168,73,1,14,241,3734.06
+Pegasus,Istanbul,London,2430,78,1,1,215,2491.22
+Turkish Airlines,Ankara,Paris,2064,84,1,19,208,3200.47
+AJet,Izmir,Berlin,1854,12,1,18,227,3544.36
+Turkish Airlines,Adana,Amsterdam,2146,13,1,2,195,4069.4
+SunExpress,Ankara,Amsterdam,2071,84,0,23,182,2590.83
+Turkish Airlines,Istanbul,Berlin,1733,35,0,15,164,3915.4
+SunExpress,Ankara,London,2629,3,1,2,260,4466.01
+AJet,Adana,Paris,2322,26,0,11,184,3545.13
+Pegasus,Istanbul,Dubai,2984,76,0,20,252,4632.72
+AJet,Ankara,Berlin,1874,32,0,6,135,2945.95
+AJet,Istanbul,Amsterdam,2061,7,0,22,176,4062.96
+SunExpress,Istanbul,Berlin,1804,65,0,10,125,3116.89
+Turkish Airlines,Adana,Rome,1418,18,0,5,100,3771.74
+Pegasus,Istanbul,Amsterdam,2144,32,2,8,279,2306.36
+Turkish Airlines,Ankara,Dubai,3052,1,0,12,242,6373.36
+Pegasus,Adana,Berlin,1706,55,2,16,284,1401.7
+Turkish Airlines,Antalya,London,2561,41,2,22,323,4331.24
+Pegasus,Istanbul,Paris,2316,79,0,4,153,2881.73
+Pegasus,Izmir,Paris,1900,31,1,23,189,2797.46
+Pegasus,Adana,Dubai,3143,19,1,12,315,5332.26
+Pegasus,Izmir,Dubai,2634,15,1,3,304,3911.56
+AJet,Izmir,Dubai,2926,19,0,22,233,5361.04
+AJet,Izmir,Paris,2373,41,0,8,175,4143.87
+Pegasus,Antalya,Amsterdam,2162,8,0,14,182,4254.67
+Pegasus,Istanbul,Amsterdam,2024,37,1,16,216,3041.98
+SunExpress,Adana,London,2369,77,2,0,305,2644.39
+Turkish Airlines,Adana,Amsterdam,2323,70,1,5,225,3099.54
+Turkish Airlines,Istanbul,Amsterdam,1969,58,1,16,245,2923.63
+Turkish Airlines,Adana,London,2635,81,2,7,282,3210.32
+AJet,Adana,Berlin,1793,71,1,0,219,2083.13
+Pegasus,Antalya,Paris,2107,59,0,0,153,3013.42
+AJet,Ankara,Amsterdam,2130,78,1,19,221,3012.61
+AJet,Izmir,Dubai,2878,12,0,3,255,5453.39
+Turkish Airlines,Adana,Amsterdam,2304,74,0,2,163,3337.66
+SunExpress,Istanbul,Dubai,3088,27,0,13,224,4880.42
+AJet,Adana,Paris,2044,66,2,2,285,1422.5
+Turkish Airlines,Adana,London,2452,83,0,15,197,4563.15
+Pegasus,Antalya,Berlin,1696,45,0,13,122,2961.87
+Turkish Airlines,Ankara,Rome,1555,8,0,15,88,4211.67
+Turkish Airlines,Izmir,Paris,2088,34,0,11,143,3661.92
+Turkish Airlines,Istanbul,Berlin,1993,37,0,18,179,4524.78
+SunExpress,Adana,Paris,2246,85,1,15,239,2661.2
+Pegasus,Ankara,Dubai,2861,85,1,9,294,3315.15
+Pegasus,Istanbul,Amsterdam,2119,52,0,0,158,3743.03
+AJet,Antalya,London,2404,86,0,6,172,4011.73
+Pegasus,Antalya,Berlin,1647,40,0,3,160,2489.92
+SunExpress,Antalya,Dubai,3011,38,0,0,228,4400.92
+AJet,Istanbul,Rome,1253,76,1,6,153,1097.15
+Pegasus,Antalya,Dubai,2738,61,1,4,298,4046.98
+Pegasus,Antalya,Dubai,2954,48,1,1,278,4325.44
+SunExpress,Antalya,London,2284,42,0,7,164,4124.79
+AJet,Adana,Berlin,1710,64,1,12,197,2080.12
+SunExpress,Ankara,London,2391,68,0,4,184,3108.13
+Turkish Airlines,Ankara,London,2395,45,0,6,189,4759.76
+SunExpress,Adana,Dubai,3240,3,2,0,421,4574.04
+AJet,Izmir,Dubai,3007,10,1,1,303,4574.72
+Turkish Airlines,Izmir,London,2529,13,2,3,277,4470.77
+Pegasus,Ankara,Rome,1187,42,2,10,228,1572.55
+AJet,Antalya,Paris,2172,56,1,15,233,2793.01
+Turkish Airlines,Antalya,London,2526,73,2,18,325,3577.73
+Pegasus,Istanbul,Dubai,2877,21,0,15,226,5136.39
+SunExpress,Izmir,Dubai,3109,71,0,14,239,4916.85
+Turkish Airlines,Adana,Paris,2106,60,0,22,161,3966.69
+Pegasus,Ankara,Rome,1366,5,0,6,117,3408.83
+Pegasus,Ankara,Amsterdam,2130,32,0,19,153,3826.56
+Turkish Airlines,Adana,Rome,1420,28,0,22,90,3167.88
+SunExpress,Istanbul,Amsterdam,2123,80,1,13,289,2825.34
+AJet,Ankara,Dubai,2967,83,1,20,279,3753.25
+Turkish Airlines,Izmir,London,2472,74,1,3,257,2938.95
+SunExpress,Antalya,Berlin,1712,48,0,21,102,3224.77
+SunExpress,Istanbul,Dubai,3058,45,1,13,303,4329.34
+Turkish Airlines,Izmir,Berlin,1829,29,0,5,122,3760.07
+SunExpress,Istanbul,Berlin,1789,70,0,1,129,3368.94
+Turkish Airlines,Antalya,Rome,1348,8,0,17,125,4362.94
+SunExpress,Antalya,Berlin,1896,25,0,10,155,4549.27
+AJet,Izmir,Paris,2222,13,0,7,182,4548.87
+AJet,Ankara,Berlin,1763,45,1,9,165,2896.31
+Turkish Airlines,Istanbul,Berlin,1813,27,1,23,241,3305.61
+SunExpress,Adana,Dubai,3204,18,1,10,288,5215.77
+Turkish Airlines,Antalya,Berlin,1639,34,0,1,157,3721.97
+Turkish Airlines,Ankara,London,2592,78,1,6,285,3059.15
+Turkish Airlines,Izmir,Rome,1173,51,1,3,167,2082.44
+AJet,Antalya,Dubai,3026,75,0,16,216,3933.19
+Turkish Airlines,Antalya,London,2689,83,1,19,275,4212.64
+SunExpress,Izmir,Rome,1459,82,0,20,103,2532.29
+AJet,Ankara,Paris,2270,32,0,15,175,3598.97
+Turkish Airlines,Antalya,Rome,1333,79,0,18,98,3061.8
+Turkish Airlines,Antalya,London,2504,82,0,10,152,4211.17
+Turkish Airlines,Izmir,Dubai,2970,87,0,15,251,3198.65
+Pegasus,Istanbul,Paris,2156,32,0,2,164,3525.12
+AJet,Izmir,Dubai,2965,21,0,12,218,5309.85
+Turkish Airlines,Antalya,Amsterdam,2224,53,2,13,290,2533.28
+SunExpress,Adana,Dubai,2908,84,0,0,231,3798.08
+Turkish Airlines,Izmir,Paris,2153,82,0,13,148,4049.35
+AJet,Ankara,London,2337,52,0,17,135,3601.0
+SunExpress,Izmir,Dubai,3047,14,1,8,308,5107.61
+AJet,Istanbul,Rome,1465,39,1,13,188,1857.64
+AJet,Istanbul,Berlin,1828,65,2,6,267,2565.89
+SunExpress,Antalya,Paris,2366,51,0,6,159,3736.17
+Turkish Airlines,Adana,Amsterdam,2211,32,0,3,172,4386.4
+Turkish Airlines,Adana,Paris,2297,31,1,7,212,4934.97
+Turkish Airlines,Izmir,Dubai,3036,6,0,19,213,6501.59
+Pegasus,Istanbul,Dubai,2989,26,1,22,280,4068.0
+AJet,Adana,Berlin,1736,61,1,15,215,1893.09
+AJet,Izmir,Dubai,3266,22,0,14,244,5434.47
+SunExpress,Ankara,Amsterdam,2146,90,2,14,286,1582.85
+Turkish Airlines,Adana,Rome,1320,8,1,11,206,2389.1
+AJet,Antalya,Rome,1452,53,0,10,119,2819.7
+Turkish Airlines,Antalya,Amsterdam,2230,45,0,14,178,3665.41
+Turkish Airlines,Ankara,Amsterdam,2031,75,0,18,149,4405.26
+AJet,Adana,Amsterdam,2335,80,1,9,233,2979.47
+SunExpress,Izmir,Dubai,2989,49,0,13,186,4142.18
+Pegasus,Izmir,Amsterdam,2067,57,0,11,178,2728.3
+Turkish Airlines,Antalya,Berlin,1943,63,1,6,223,2368.99
+Pegasus,Antalya,Amsterdam,2275,47,0,6,171,3087.97
+Turkish Airlines,Istanbul,Berlin,1648,17,0,1,124,4510.53
+SunExpress,Ankara,Amsterdam,2413,39,1,10,265,4776.96
+AJet,Ankara,London,2579,22,0,17,167,5038.31
+Turkish Airlines,Adana,London,2499,42,0,16,180,4510.93
+Turkish Airlines,Antalya,Rome,1591,56,0,23,100,3087.97
+Turkish Airlines,Ankara,London,2519,19,0,0,229,4644.15
+SunExpress,Antalya,Paris,2247,23,0,18,190,5298.66
+Pegasus,Antalya,Rome,1321,75,1,19,123,1655.75
+AJet,Ankara,Rome,1470,34,2,10,213,3091.75
+AJet,Izmir,Amsterdam,2257,18,0,6,171,4604.66
+Pegasus,Adana,Berlin,1802,65,2,8,259,1266.18
+Turkish Airlines,Izmir,Dubai,2905,65,1,16,262,3944.87
+SunExpress,Istanbul,Dubai,3016,75,1,20,336,3852.38
+Turkish Airlines,Antalya,Paris,2242,69,1,15,244,3358.56
+Pegasus,Izmir,London,2340,90,1,12,254,2280.87
+AJet,Izmir,London,2323,52,1,15,230,4266.25
+AJet,Antalya,Berlin,1868,26,0,1,158,3066.11
+SunExpress,Adana,London,2188,78,0,14,161,3052.59
+Turkish Airlines,Ankara,Dubai,3025,24,0,1,227,5815.85
+Pegasus,Izmir,Berlin,1743,27,0,23,146,3142.12
+Pegasus,Istanbul,Berlin,1957,75,1,21,183,2640.32
+Pegasus,Antalya,Dubai,2941,80,0,12,258,3348.33
+Turkish Airlines,Izmir,Rome,1479,31,0,8,117,3883.34
+Turkish Airlines,Ankara,Berlin,1752,66,0,17,160,3776.56
+Turkish Airlines,Antalya,Amsterdam,2214,84,0,15,149,3666.54
+Turkish Airlines,Izmir,Paris,2338,72,1,16,226,3604.58
+Pegasus,Izmir,Paris,2194,1,1,12,211,4289.54
+Pegasus,Izmir,Dubai,3120,60,0,5,245,4644.79
+AJet,Ankara,Dubai,2881,16,0,1,223,4911.77
+Pegasus,Istanbul,Dubai,3035,77,0,6,224,3539.05
+Pegasus,Adana,London,2611,7,0,12,181,4327.75
+Turkish Airlines,Istanbul,Berlin,1879,90,1,10,184,2890.9
+Pegasus,Ankara,Paris,2480,16,1,12,255,3932.94
+Turkish Airlines,Antalya,London,2408,38,0,6,176,4414.67
+Turkish Airlines,Istanbul,Amsterdam,2035,22,0,22,143,4123.46
+Pegasus,Antalya,London,2381,74,2,8,344,2148.97
+Pegasus,Antalya,Dubai,3079,36,1,20,300,3970.28
+Turkish Airlines,Antalya,London,2560,68,0,9,222,4512.02
+Pegasus,Ankara,London,2512,7,0,10,183,4246.13
+Pegasus,Istanbul,Berlin,1665,41,0,14,133,2543.04
+AJet,Adana,London,2592,82,2,6,328,2236.44
+AJet,Ankara,Paris,2103,84,0,5,128,2152.38
+AJet,Adana,Amsterdam,2339,19,0,9,208,4613.65
+Turkish Airlines,Istanbul,Dubai,3343,36,2,19,384,5626.84
+AJet,Istanbul,Berlin,1844,37,1,3,222,2669.23
+Pegasus,Antalya,Paris,2320,51,0,10,163,3687.19
+Pegasus,Adana,Paris,2191,49,0,16,165,3501.72
+AJet,Adana,Paris,2033,10,0,16,139,3605.65
+Pegasus,Antalya,Rome,1328,69,1,10,192,1534.91
+Pegasus,Ankara,Berlin,1669,21,0,1,135,3656.85
+AJet,Adana,Paris,2076,29,2,0,297,3056.68
+SunExpress,Antalya,Rome,1607,76,2,11,281,1711.37
+SunExpress,Istanbul,Dubai,3033,63,0,19,256,5177.51
+Pegasus,Istanbul,Paris,2296,36,1,0,257,2581.09
+Pegasus,Adana,Paris,2213,83,0,21,142,3593.78
+AJet,Ankara,Dubai,2979,36,0,16,215,4802.57
+Turkish Airlines,Antalya,Paris,2366,51,1,0,227,4273.81
+SunExpress,Istanbul,Dubai,2996,23,0,8,245,5635.86
+Pegasus,Ankara,London,2564,17,0,5,201,4388.57
+Turkish Airlines,Ankara,Amsterdam,2176,45,0,22,140,4019.88
+Turkish Airlines,Ankara,London,2459,51,0,13,185,4522.61
+SunExpress,Antalya,London,2331,73,0,7,149,3555.05
+Turkish Airlines,Adana,Amsterdam,1963,36,1,6,215,3882.9
+Turkish Airlines,Adana,Berlin,1769,81,1,13,168,1848.67
+Turkish Airlines,Antalya,Amsterdam,2207,55,1,0,245,3382.12
+Turkish Airlines,Ankara,Amsterdam,2046,7,1,6,230,5019.43
+Turkish Airlines,Adana,Paris,2246,67,0,3,211,3531.07
+AJet,Izmir,Dubai,3006,52,1,14,313,3826.03
+Turkish Airlines,Izmir,Dubai,2741,36,0,16,202,4625.22
+SunExpress,Antalya,Amsterdam,2090,43,0,11,177,3702.84
+SunExpress,Antalya,Berlin,1849,28,2,3,244,2342.74
+Pegasus,Adana,Rome,1446,56,0,8,92,2505.26
+Turkish Airlines,Izmir,London,2362,52,0,20,188,4906.05
+Pegasus,Antalya,Paris,2269,41,0,4,131,3348.74
+Turkish Airlines,Antalya,Amsterdam,2323,26,0,3,178,5031.19
+Pegasus,Ankara,Berlin,1893,36,0,2,125,3517.14
+SunExpress,Ankara,Paris,2239,45,0,19,174,4430.73
+SunExpress,Antalya,Berlin,1744,43,1,2,178,2742.22
+AJet,Istanbul,Berlin,1724,28,0,13,141,4647.5
+Turkish Airlines,Ankara,Paris,2306,53,0,23,178,4570.31
+AJet,Antalya,Berlin,1823,21,0,15,168,3660.7
+AJet,Adana,Rome,1476,46,1,9,179,2096.63
+Pegasus,Izmir,London,2516,11,0,4,178,4358.18
+AJet,Ankara,Amsterdam,2298,43,0,0,172,4239.03
+Turkish Airlines,Izmir,Rome,1411,71,0,3,82,3369.56
+Turkish Airlines,Antalya,Berlin,1894,74,1,22,219,3456.83
+Pegasus,Izmir,Rome,1504,63,1,3,192,2060.08
+Turkish Airlines,Istanbul,Rome,1303,68,1,0,215,1802.49
+Turkish Airlines,Izmir,Dubai,2783,6,1,19,267,5665.61
+SunExpress,Izmir,Berlin,1985,31,0,10,147,3426.69
+SunExpress,Antalya,Rome,1431,59,0,8,99,2211.76
+Pegasus,Adana,Dubai,2794,73,0,17,219,4054.16
+SunExpress,Adana,Rome,1314,53,0,12,109,2527.78
+SunExpress,Antalya,Berlin,1893,77,0,21,145,3421.6
+Turkish Airlines,Ankara,Rome,1366,25,0,11,127,3676.35
+Pegasus,Izmir,London,2439,14,0,17,175,4809.38
+Pegasus,Istanbul,Paris,2418,8,1,21,271,3984.64
+Turkish Airlines,Adana,Amsterdam,2074,53,0,11,170,3776.51
+AJet,Adana,Paris,2154,60,1,6,230,2089.65
+Pegasus,Adana,Paris,2275,26,1,23,234,2554.4
+Pegasus,Ankara,London,2547,71,0,5,244,3672.01
+Turkish Airlines,Ankara,Paris,2310,67,0,0,161,3600.25
+Turkish Airlines,Adana,Dubai,3109,33,1,13,310,5371.25
+SunExpress,Izmir,Amsterdam,2224,22,1,23,221,4027.34
+Turkish Airlines,Antalya,Berlin,1859,67,0,2,179,3150.02
+Turkish Airlines,Izmir,Dubai,2969,61,0,20,246,5399.37
+Turkish Airlines,Izmir,London,2508,16,1,19,244,4682.54
+Pegasus,Antalya,Amsterdam,2213,23,1,22,245,2693.9
+Pegasus,Adana,Paris,2276,44,0,10,180,3882.32
+Pegasus,Ankara,Amsterdam,2293,47,0,6,166,3301.9
+Turkish Airlines,Adana,Dubai,3067,15,1,12,316,5117.71
+Turkish Airlines,Ankara,Amsterdam,2205,86,0,3,177,4218.39
+SunExpress,Izmir,Dubai,2903,35,1,20,293,3938.41
+AJet,Adana,London,2508,35,0,15,192,4188.15
+AJet,Adana,Rome,1397,6,0,11,116,2770.33
+AJet,Adana,Paris,2273,79,0,12,179,3312.55
+AJet,Ankara,Berlin,2065,22,0,17,160,4224.62
+Turkish Airlines,Adana,Berlin,1737,89,2,12,251,2000.99
+Pegasus,Adana,Rome,1451,45,0,20,145,2405.79
+Pegasus,Adana,Paris,2378,79,2,22,292,1774.26
+Turkish Airlines,Istanbul,Paris,2262,17,0,22,183,5242.4
+SunExpress,Antalya,London,2781,15,1,14,273,5194.57
+Pegasus,Adana,Paris,2205,73,2,17,335,2514.37
+AJet,Antalya,Dubai,3039,74,1,7,281,3637.78
+SunExpress,Ankara,London,2404,49,0,0,170,3928.58
+Pegasus,Antalya,Amsterdam,2158,3,1,9,212,5044.49
+SunExpress,Istanbul,Amsterdam,2230,85,0,20,178,3448.47
+Pegasus,Izmir,Dubai,3102,36,2,3,341,4364.24
+SunExpress,Antalya,Berlin,1838,85,0,13,132,2201.37
+Pegasus,Izmir,Amsterdam,2351,79,0,4,138,2949.92
+Pegasus,Antalya,Rome,1389,77,0,10,112,2478.08
+Pegasus,Ankara,London,2460,62,1,3,244,3137.93
+Turkish Airlines,Antalya,Rome,1724,61,2,17,233,2480.44
+Pegasus,Antalya,Rome,1447,48,0,19,133,2500.94
+SunExpress,Antalya,Rome,1314,3,1,18,140,3613.81
+AJet,Ankara,Paris,2167,35,2,16,313,3225.37
+Turkish Airlines,Ankara,Rome,1287,66,0,5,85,3245.61
+Turkish Airlines,Ankara,Rome,1512,74,0,12,148,3499.57
+Turkish Airlines,Izmir,Dubai,2956,51,1,2,307,4580.85
+Turkish Airlines,Izmir,Amsterdam,2215,64,1,8,215,3592.27
+SunExpress,Ankara,Amsterdam,2192,2,0,12,150,4914.4
+Pegasus,Izmir,Paris,2338,43,1,16,257,3433.73
+Turkish Airlines,Ankara,Berlin,1698,46,0,2,125,3121.52
+Pegasus,Ankara,Dubai,2871,81,2,19,347,2637.3
+Turkish Airlines,Antalya,Rome,1427,28,1,11,200,3306.52
+Turkish Airlines,Adana,Paris,2322,21,1,21,229,4533.59
+AJet,Ankara,Berlin,1840,32,0,12,143,3283.43
+AJet,Adana,Amsterdam,2103,16,0,13,181,4299.76
+SunExpress,Izmir,Amsterdam,2281,51,0,16,192,3886.86
+AJet,Istanbul,Paris,2161,58,0,19,163,4239.2
+Pegasus,Ankara,Rome,1337,73,1,3,162,700.0
+AJet,Istanbul,Rome,1287,88,0,12,64,1826.11
+SunExpress,Istanbul,Dubai,3156,7,0,0,222,5896.88
+AJet,Ankara,Dubai,3076,23,0,11,243,4390.37
+SunExpress,Izmir,Rome,1473,28,0,19,111,3075.29
+AJet,Antalya,Amsterdam,2350,23,0,20,182,4167.31
+SunExpress,Istanbul,Paris,2588,75,1,6,285,3243.68
+Turkish Airlines,Adana,Amsterdam,1995,13,1,9,195,4990.89
+AJet,Ankara,Paris,2161,3,0,13,162,5026.29
+Pegasus,Istanbul,Rome,1326,78,1,9,171,1427.78
+Pegasus,Antalya,Amsterdam,2098,87,1,4,212,2347.12
+AJet,Antalya,Paris,2121,21,0,7,192,4476.77
+SunExpress,Antalya,London,2464,30,1,9,273,4325.05
+SunExpress,Istanbul,Rome,1254,46,0,12,102,2699.09
+Turkish Airlines,Istanbul,Amsterdam,2240,48,0,22,208,4407.5
+AJet,Ankara,Amsterdam,2206,90,0,13,140,3382.53
+AJet,Izmir,Paris,2308,37,0,9,177,4559.99
+Pegasus,Adana,Berlin,1861,2,1,15,215,2846.19
+Turkish Airlines,Ankara,Paris,2322,39,2,18,290,4188.79
+Turkish Airlines,Istanbul,Rome,1355,51,1,10,175,3382.7
+AJet,Adana,Amsterdam,2455,47,1,11,232,3428.74
+Pegasus,Istanbul,London,2528,47,1,5,273,3916.57
+SunExpress,Istanbul,Amsterdam,1977,84,2,20,303,2284.48
+Pegasus,Izmir,Berlin,1680,73,0,20,135,2666.19
+SunExpress,Izmir,Amsterdam,1991,23,0,4,116,3773.25
+Pegasus,Antalya,Paris,2252,32,1,8,219,2861.7
+AJet,Adana,London,2485,61,0,6,202,3506.09
+Turkish Airlines,Adana,Rome,1344,37,0,22,104,2926.7
+Pegasus,Ankara,Berlin,2041,39,0,1,103,2844.67
+AJet,Adana,Dubai,3066,16,1,4,326,5198.11
+SunExpress,Antalya,Rome,1487,23,0,7,117,3726.43
+SunExpress,Istanbul,Berlin,1688,67,0,13,113,2692.07
+Turkish Airlines,Adana,Paris,2130,76,0,5,184,3248.58
+Pegasus,Istanbul,London,2504,71,0,12,179,3570.47
+Turkish Airlines,Izmir,London,2521,28,1,17,245,5143.82
+Turkish Airlines,Antalya,Dubai,2777,13,0,19,221,5536.46
+AJet,Ankara,Rome,1378,15,1,2,207,2570.57
+AJet,Ankara,London,2502,36,1,3,290,3946.73
+AJet,Izmir,Berlin,1774,47,0,2,144,2147.1
+SunExpress,Adana,Berlin,1702,81,1,21,205,2176.47
+AJet,Ankara,Amsterdam,2135,81,1,15,245,2159.03
+AJet,Antalya,Berlin,1779,1,1,12,177,3332.22
+Turkish Airlines,Izmir,Berlin,1811,64,0,18,152,3461.1
+Turkish Airlines,Istanbul,Paris,2323,27,0,14,164,4822.8
+AJet,Antalya,Berlin,1930,18,2,5,285,3587.95
+SunExpress,Adana,Dubai,2965,50,1,12,289,3856.68
+Turkish Airlines,Izmir,Rome,1345,4,2,16,243,3025.93
+Pegasus,Istanbul,Rome,1453,31,2,0,244,2756.15
+AJet,Istanbul,Berlin,1873,50,0,14,83,2921.24
+Turkish Airlines,Izmir,Rome,1348,25,1,11,172,3710.87
+Pegasus,Izmir,Dubai,3095,54,0,1,251,4348.88
+SunExpress,Izmir,Berlin,1918,42,1,6,221,3554.26
+AJet,Ankara,Rome,1555,72,0,10,118,2867.83
+Turkish Airlines,Izmir,Amsterdam,2413,17,0,8,218,5383.09
+SunExpress,Ankara,Rome,1296,6,1,6,171,2705.75
+Pegasus,Antalya,Amsterdam,2202,48,1,15,243,2718.88
+SunExpress,Antalya,Rome,1401,24,1,9,194,2979.57
+Turkish Airlines,Antalya,London,2488,64,0,11,199,4596.94
+Pegasus,Istanbul,Amsterdam,2122,9,0,19,145,4435.26
+Pegasus,Adana,Berlin,1622,52,2,2,206,1494.85
+Turkish Airlines,Istanbul,Berlin,1811,90,0,8,130,3243.44
+SunExpress,Adana,Berlin,1708,9,0,1,147,3999.99
+Turkish Airlines,Istanbul,Amsterdam,2210,28,1,22,228,4648.56
+Turkish Airlines,Izmir,London,2405,76,0,4,201,3571.39
+Pegasus,Istanbul,Rome,1268,49,1,19,166,1935.56
+AJet,Istanbul,Paris,2278,16,0,4,201,4411.24
+AJet,Antalya,Rome,1418,20,1,7,168,3553.51
+SunExpress,Antalya,Rome,1470,69,2,14,252,1883.9
+Turkish Airlines,Istanbul,London,2762,78,2,19,353,3347.76
+Pegasus,Adana,London,2533,33,1,4,290,3446.62
+Turkish Airlines,Ankara,Amsterdam,2258,43,0,5,140,3896.26
+Pegasus,Ankara,Amsterdam,2071,71,1,21,215,2573.74
+SunExpress,Ankara,Berlin,1646,16,1,7,209,3981.26
+AJet,Izmir,Rome,1590,19,1,5,218,2176.46
+Pegasus,Istanbul,Paris,2139,70,1,17,234,2266.2
+Pegasus,Izmir,Rome,1275,17,1,2,157,1956.33
+SunExpress,Ankara,London,2495,70,1,20,272,3543.67
+Pegasus,Istanbul,Rome,1389,45,1,21,189,2674.55
+Turkish Airlines,Ankara,Berlin,1692,90,0,20,123,3239.98
+Pegasus,Antalya,Amsterdam,2163,3,0,7,173,5000.02
+Turkish Airlines,Antalya,Amsterdam,2348,86,1,2,269,2511.77
+Turkish Airlines,Ankara,Rome,1303,21,0,10,138,4296.08
+Turkish Airlines,Ankara,Berlin,1633,4,1,8,205,3964.41
+Pegasus,Antalya,Berlin,1913,66,1,23,213,2575.85
+AJet,Antalya,Amsterdam,2259,48,0,15,173,3060.38
+Pegasus,Adana,Amsterdam,2126,76,1,22,240,2271.48
+Pegasus,Adana,Berlin,1610,10,1,18,187,3257.01
+SunExpress,Adana,Berlin,1711,8,1,17,200,3987.05
+AJet,Adana,Berlin,1793,52,0,2,117,2201.15
+Pegasus,Izmir,Amsterdam,2340,80,1,1,271,2497.3
+Turkish Airlines,Ankara,Amsterdam,2076,37,0,1,137,3714.91
+SunExpress,Ankara,Amsterdam,2190,72,1,14,225,2863.7
+Turkish Airlines,Ankara,Rome,1481,82,0,4,116,2906.14
+Turkish Airlines,Antalya,Berlin,1514,79,1,23,221,2815.37
+SunExpress,Antalya,Dubai,3124,46,1,3,297,4142.99
+Pegasus,Adana,Rome,1258,63,1,22,148,1789.39
+AJet,Istanbul,Berlin,1840,48,0,16,131,3680.36
+Pegasus,Izmir,Berlin,1830,61,1,2,239,1532.2
+AJet,Ankara,Berlin,1930,52,1,1,157,2841.44
+Turkish Airlines,Adana,Berlin,1866,48,0,9,123,4381.9
+Turkish Airlines,Ankara,Amsterdam,1915,40,2,8,332,3240.26
+Turkish Airlines,Istanbul,London,2406,59,1,7,262,3711.19
+Turkish Airlines,Izmir,London,2517,68,2,12,301,3599.43
+SunExpress,Adana,Amsterdam,2177,83,2,3,297,1477.45
+Turkish Airlines,Adana,Rome,1457,56,2,3,243,2021.91
+Pegasus,Istanbul,Berlin,1895,10,1,16,228,3322.7
+AJet,Ankara,Dubai,3073,53,1,23,338,4293.47
+AJet,Istanbul,Amsterdam,2174,29,0,6,175,3644.85
+Pegasus,Ankara,Dubai,2778,3,0,22,203,4614.67
+Pegasus,Izmir,Berlin,1745,7,1,8,215,3444.82
+SunExpress,Ankara,Paris,2300,54,0,8,163,4325.56
+AJet,Istanbul,Rome,1269,86,1,2,142,2203.23
+AJet,Izmir,London,2576,46,0,10,163,3689.01
+SunExpress,Istanbul,Dubai,3109,41,0,11,208,5074.39
+AJet,Ankara,Amsterdam,2215,8,0,15,152,3760.14
+Turkish Airlines,Istanbul,Amsterdam,1832,61,0,3,117,3949.52
+Pegasus,Istanbul,Paris,2097,5,0,4,168,3755.83
+Turkish Airlines,Izmir,Paris,2476,76,0,10,166,4007.14
+AJet,Adana,London,2434,74,1,1,189,2554.79
+SunExpress,Antalya,Dubai,2762,90,0,3,192,3532.02
+Pegasus,Istanbul,Paris,2398,26,0,15,175,4258.78
+Pegasus,Istanbul,Dubai,3002,15,0,22,219,5275.98
+Turkish Airlines,Ankara,Amsterdam,2333,27,0,13,210,4647.94
+SunExpress,Antalya,Paris,2283,72,0,3,163,2755.79
+Turkish Airlines,Antalya,Amsterdam,2255,20,1,23,256,4579.86
+Turkish Airlines,Adana,Dubai,3044,80,1,12,299,4073.82
+Turkish Airlines,Ankara,Rome,1484,14,0,17,113,4637.69
+Turkish Airlines,Istanbul,Dubai,3273,5,1,4,300,5618.15
+Pegasus,Istanbul,Paris,2367,20,0,13,181,3557.84
+Pegasus,Istanbul,Rome,1210,68,0,1,78,1874.89
+Turkish Airlines,Istanbul,Amsterdam,2254,55,1,15,242,4245.88
+Turkish Airlines,Adana,Amsterdam,2337,32,0,4,175,4589.63
+Turkish Airlines,Ankara,Rome,1544,60,1,21,165,2890.13
+Pegasus,Adana,London,2449,59,0,1,208,3081.11
+Turkish Airlines,Izmir,Rome,1540,50,0,15,127,3928.11
+AJet,Izmir,London,2611,47,0,3,192,3555.91
+Turkish Airlines,Izmir,Paris,2559,10,0,16,200,4928.59
+Turkish Airlines,Adana,Amsterdam,2110,24,2,11,291,3713.51
+Pegasus,Istanbul,Amsterdam,2139,48,0,23,147,2667.34
+Pegasus,Istanbul,Amsterdam,2163,13,1,15,233,4129.59
+Turkish Airlines,Izmir,Amsterdam,2141,43,1,8,217,4251.93
+Turkish Airlines,Ankara,Amsterdam,2093,11,1,2,207,4547.94
+SunExpress,Izmir,Amsterdam,1868,71,0,14,111,2930.25
+Turkish Airlines,Antalya,Paris,2198,10,0,10,162,5133.05
+Pegasus,Izmir,Rome,1444,9,0,1,122,2667.74
+Pegasus,Ankara,Paris,2191,58,1,13,220,2658.72
+Turkish Airlines,Ankara,Paris,2482,20,0,5,241,4572.41
+Pegasus,Antalya,Dubai,3002,32,2,5,379,4000.96
+AJet,Ankara,Dubai,3155,29,1,0,334,4864.46
+SunExpress,Izmir,London,2531,20,0,8,211,5394.47
+Turkish Airlines,Izmir,Rome,1499,69,1,5,217,2530.46
+Turkish Airlines,Antalya,Berlin,1834,63,0,1,125,3808.33
+Turkish Airlines,Antalya,Berlin,1964,22,2,10,230,3670.14
+Pegasus,Izmir,Rome,1407,62,0,5,99,1901.44
+AJet,Ankara,London,2560,65,2,3,338,2889.47
+Turkish Airlines,Ankara,Dubai,3044,49,1,11,302,4538.41
+Turkish Airlines,Izmir,Rome,1365,53,1,1,176,2609.92
+SunExpress,Ankara,Dubai,3049,85,0,23,261,3526.77
+Turkish Airlines,Antalya,Rome,1668,41,1,11,201,2824.35
+Pegasus,Ankara,Dubai,2968,35,0,23,244,4804.16
+AJet,Antalya,London,2550,49,1,21,242,4190.18
+Turkish Airlines,Antalya,Dubai,3151,76,0,23,220,4456.49
+Turkish Airlines,Adana,London,2637,64,0,13,235,4592.5
+Turkish Airlines,Istanbul,Berlin,1801,7,0,10,141,4612.16
+SunExpress,Antalya,London,2214,42,0,17,158,4098.1
+Turkish Airlines,Istanbul,Amsterdam,2262,67,0,1,162,4538.28
+Turkish Airlines,Ankara,Rome,1134,21,1,20,139,3482.49
+Turkish Airlines,Istanbul,Berlin,1976,89,0,7,138,3886.35
+Turkish Airlines,Istanbul,Rome,1420,73,1,0,149,3124.52
+AJet,Istanbul,Paris,2370,77,0,5,152,2994.95
+Turkish Airlines,Istanbul,Paris,2142,8,1,5,226,4039.15
+Pegasus,Adana,Dubai,2814,53,1,0,270,3254.65
+Pegasus,Istanbul,Amsterdam,2231,48,0,16,194,3422.95
+SunExpress,Ankara,Amsterdam,2196,57,1,2,240,1997.18
+Turkish Airlines,Antalya,Dubai,2941,77,2,20,362,3937.28
+SunExpress,Adana,Paris,2260,32,1,10,224,3561.17
+Pegasus,Adana,Paris,2582,49,0,17,196,4439.0
+Turkish Airlines,Istanbul,Berlin,1900,62,0,8,153,4099.97
+AJet,Adana,Berlin,1926,68,1,3,227,2023.22
+SunExpress,Antalya,Berlin,1901,70,0,4,144,3082.23
+Turkish Airlines,Istanbul,Berlin,1978,31,1,15,239,4103.81
+SunExpress,Izmir,Berlin,1777,90,0,17,137,2293.83
+Pegasus,Adana,Rome,1153,1,1,6,170,2206.04
+Pegasus,Ankara,London,2477,45,0,8,181,3216.1
+SunExpress,Istanbul,Paris,2347,55,0,22,144,3307.49
+Pegasus,Adana,Dubai,2884,6,2,20,357,4080.01
+AJet,Adana,Rome,1379,41,1,9,186,2445.42
+Turkish Airlines,Adana,Amsterdam,2117,54,1,5,239,3026.1
+AJet,Adana,London,2680,55,2,7,345,3134.62
+Pegasus,Adana,Dubai,3090,11,0,12,231,4604.37
+Turkish Airlines,Izmir,London,2578,25,0,13,182,5040.95
+Pegasus,Istanbul,Rome,1475,23,0,4,124,3200.04
+Turkish Airlines,Antalya,Rome,1396,58,0,1,116,3141.95
+Turkish Airlines,Ankara,Berlin,1824,30,0,11,129,3964.94
+Turkish Airlines,Izmir,Rome,1258,52,2,19,249,1670.07
+Pegasus,Antalya,Berlin,1538,66,0,3,101,2016.52
+Turkish Airlines,Adana,Berlin,1818,72,0,9,128,3343.58
+Turkish Airlines,Ankara,Rome,1439,17,0,3,143,3551.43
+AJet,Ankara,Dubai,3145,82,0,5,259,4055.24
+AJet,Antalya,Berlin,1989,15,0,14,146,4416.47
